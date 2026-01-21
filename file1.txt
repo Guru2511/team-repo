@@ -1,2 +1,3 @@
 this github repository
 next day in learing git commands
+next day in learning git commands
